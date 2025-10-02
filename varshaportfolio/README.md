@@ -7,11 +7,19 @@ A personal portfolio website built with Flask.
 - Contact form with Flask handling and flash messages
 - Styled with CSS
 
+## Tech Stack
+- **Backend:** Python (Flask)
+- **Frontend:** HTML, CSS
+- **Template Engine:** Jinja2
+
 ## How to Run
 ```bash
+# Clone the repository
 git clone <your_repo_url>
 cd portfolio-flask
+
+# Install dependencies
 pip install flask
+
+# Run the app
 python app.py
-```
-Then open `http://127.0.0.1:5000/` in your browser.
